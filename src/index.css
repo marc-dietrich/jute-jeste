@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "OptimaExtraBlack";
+  src: url("/src/assets/font/optima-extra-black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+:root {
+  --background-green: #68775c;
+  --main-green: #607050;
+  --orange: #d4742d;
+  --beige: #ffebd3;
+  --text: #38442e;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-green);
+}
+
+body {
+  overflow-y: auto;
+}
+
+
+#root {
+  margin: 0;
+  padding: 0;
+  font-family: "OptimaExtraBlack", sans-serif;
+}
+
+nav a {
+  color: var(--beige);
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.about-section {
+  background: var(--beige);
+  padding: 1rem 2rem;
+  color: var(--text);
+}
+
+/* TOP SECTION --------------------------------------- */
+
+.about-top {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-bottom: "100%";
+}
+
+.about-image {
+  width: 40%;
+  max-width: 300px;
+}
+
+.about-text h5 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--orange);
+  margin-bottom: 1rem;
+  margin-top: 0rem;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 100vw;
+}
+
+/* FEATURES ------------------------------------------- */
+
+.about-features {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.feature {
+  text-align: center;
+  flex: 1;
+  color: var(--orange);
+}
+
+.feature p {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* CIRCLE ICONS --------------------------------------- */
+
+.circle {
+  width: 25vw;
+  height: 25vw;
+  background: var(--beige);
+  border-radius: 50%;
+  border: 6px solid var(--orange);
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle img {
+  width: 70%;
+}
+.people-strip img {
+  width: 100%;                  /* keep nice margins */
+  max-width: 1200px;           /* don't let it grow too large */
+  display: block;
+  margin: auto;
+}
+
+
+.footer-section {
+  background: var(--beige);
+  border-top: 8px solid var(--main-green);
+  padding: 3% 3%;
+  color: var(--text);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 3%;
+  margin: 0 auto;
+}
+
+/* LEFT SIDE LOGO */
+.footer-logo img {
+  margin-top: 70%;
+  width: 20vw;
+  height: 20vw;
+}
+
+/* RIGHT SIDE COLUMNS */
+.footer-columns {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.footer-col h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--main-green);
+}
+
+.footer-col p {
+  margin: 0.2rem 0.5rem;
+  font-size: 0.95rem;
+}
+
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;     /* spacing between icon + text */
+  text-decoration: none;
+  color: var(--text);
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.social-icon {
+  width: 22px;     /* adjust as needed */
+  height: 22px;
+  object-fit: contain;
+  display: block;
+}
+
+p {
+  margin: 0;
+}
